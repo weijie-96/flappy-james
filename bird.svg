@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Portrait bird sprite">
+  <defs>
+    <linearGradient id="skin" x1="38" x2="125" y1="45" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffd49b"/>
+      <stop offset="1" stop-color="#ec9e69"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="45" x2="119" y1="11" y2="65" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2d3139"/>
+      <stop offset=".55" stop-color="#06070a"/>
+      <stop offset="1" stop-color="#16191f"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#3f210c" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path fill="#ffc400" stroke="#47270d" stroke-linejoin="round" stroke-width="6" d="M31 76c-14-5-22-1-25 8 11 1 20 6 27 13-13-2-23 1-29 9 13 5 26 7 39 5-9 6-17 13-21 22 18-1 35-11 50-31L31 76Z"/>
+    <path fill="#ffc400" stroke="#47270d" stroke-linejoin="round" stroke-width="6" d="M129 76c14-5 22-1 25 8-11 1-20 6-27 13 13-2 23 1 29 9-13 5-26 7-39 5 9 6 17 13 21 22-18-1-35-11-50-31l41-26Z"/>
+    <ellipse cx="79" cy="86" fill="url(#skin)" stroke="#4b250f" stroke-width="6" rx="54" ry="60"/>
+    <path fill="url(#hair)" d="M31 72c-2-18 5-36 22-49 23-18 57-16 78 4 13 12 17 28 13 44-12-18-30-25-54-21-22 4-42 10-59 22Z"/>
+    <path fill="#111318" d="M33 69c8-25 28-39 59-42-15 8-25 18-30 31 15-15 35-24 61-25-13 9-22 20-25 33 13-9 27-12 42-8-11-25-31-41-59-45-33-5-58 13-72 42l24 14Z" opacity=".95"/>
+    <path fill="#533019" d="M33 82c-11 2-15 15-8 25 5 7 13 8 20 3l-5-26-7-2Z"/>
+    <path fill="#f0a16b" d="M36 90c-4 3-5 10-1 14 3-4 7-6 12-5-2-5-5-8-11-9Z"/>
+    <path fill="none" stroke="#14171b" stroke-linecap="round" stroke-width="5" d="M49 76c11-7 24-7 37-1M98 75c12-6 23-4 34 3"/>
+    <g fill="#20140f">
+      <ellipse cx="66" cy="91" rx="6.5" ry="8"/>
+      <ellipse cx="111" cy="91" rx="6.5" ry="8"/>
+    </g>
+    <g fill="none" stroke="#34393f" stroke-width="4">
+      <circle cx="68" cy="90" r="18"/>
+      <circle cx="111" cy="90" r="18"/>
+      <path d="M86 89h7"/>
+      <path d="M49 87 29 83M130 87l17-4"/>
+    </g>
+    <path fill="#cf7553" d="M88 96c4 9 3 16-3 20 9 1 16-2 20-9-8 1-13-3-17-11Z" opacity=".55"/>
+    <path fill="#561d14" d="M55 116c14 19 45 24 66 5-16 10-42 10-66-5Z"/>
+    <path fill="#fff" d="M63 119c13 9 31 11 48 2-12 3-30 2-48-2Z"/>
+  </g>
+</svg>

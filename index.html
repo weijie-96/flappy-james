@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flappy James</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="shell" aria-label="Flappy James game">
+      <section class="game-wrap">
+        <canvas id="game" width="432" height="768" aria-label="Game canvas"></canvas>
+        <div class="hud" aria-hidden="true">
+          <div class="score-chip">
+            <span>Score</span>
+            <strong id="score">0</strong>
+          </div>
+          <button id="soundToggle" class="icon-button" type="button" title="Toggle sound" aria-label="Toggle sound">
+            <span id="soundIcon">♪</span>
+          </button>
+        </div>
+        <div id="overlay" class="overlay">
+          <h1>Flappy James</h1>
+          <p id="overlayText">Tap, click, or press Space to fly through the pipes.</p>
+          <button id="startButton" type="button">Start</button>
+        </div>
+      </section>
+    </main>
+    <script src="./game.js"></script>
+  </body>
+</html>

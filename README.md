@@ -1,4 +1,4 @@
-# Flappy James
+# Flappy Jude
 
 A small Flappy Bird-style browser game built with HTML canvas.
 
